@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentinelle — CTF EDR</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="intro" class="intro">
+  <div class="intro-box">
+    <div class="logo big">◈ SENTINELLE <span>EDR</span></div>
+    <p class="muted">Kerberos Labs — Console d'analyse v4.2</p>
+    <div class="brief">
+      <p><b>Ordre de mission.</b> Le 27 novembre, une APT a compromis un poste chez un client protégé par <b>Sentinelle</b>, notre EDR. Une seule alerte a été levée et personne n'a vu le reste.</p>
+      <p>Ta mission : lire la télémétrie, trouver les angles morts des règles, les reproduire dans le labo, puis <b>corriger les règles</b> pour que l'attaque ne passe plus.</p>
+      <p class="muted small">18 drapeaux, 6 chapitres. Les réponses sont des valeurs trouvées dans le jeu (nom d'hôte, PID, IP…) ou des jetons <code>SNT-XXXXXXXXXXXX</code>. La casse n'a pas d'importance. Tout est fictif et simulé dans le navigateur.</p>
+    </div>
+    <button id="start" class="btn primary">Se connecter à la console</button>
+  </div>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="side">
+    <div class="logo">◈ SENTINELLE <span>EDR</span></div>
+    <nav id="nav"></nav>
+    <div class="score"><div class="bar"><div id="bar"></div></div><span id="scoreTxt">0 / 18</span></div>
+    <div class="tenant">Tenant : <code>KRB-Q7-4F1A-PARIS</code><br>Analyste : invité</div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="js/sha256.js"></script>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
