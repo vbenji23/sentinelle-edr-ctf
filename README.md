@@ -1,3 +1,5 @@
+en ligne sur https://vbenji23.github.io/sentinelle-edr-ctf/
+
 # ◈ Sentinelle — CTF EDR
 
 Un CTF jouable dans le navigateur sur le thème des **EDR** (Endpoint Detection & Response).
